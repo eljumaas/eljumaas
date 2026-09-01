@@ -1,68 +1,61 @@
-<!-- <h3 title="hehehe"> Hi there! 👋</h3> -->
+<h1 align="center">Hi 👋, I'm Ahmad Jumaa</h1>
+<h3 align="center">Offensive Security Learner | Cybersecurity Student | CTF Player</h3>
 
-<!--
-**ZamranxD/ZamranxD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://fridayshop.space/" target="_blank">
+    <img src="https://img.shields.io/badge/Website-fridayshop.space-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Website">
+  </a>
+  <a href="https://blog.fridayshop.space/data/" target="_blank">
+    <img src="https://img.shields.io/badge/Blog-Latest%20Posts-1f2937?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog">
+  </a>
+  <a href="https://www.linkedin.com/in/eljumaa/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://x.com/slgu_/" target="_blank">
+    <img src="https://img.shields.io/badge/X-Follow-111827?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=850&lines=Building+real-world+offensive+security+skills.;Sharing+cybersecurity+writeups+and+research.;Always+learning%2C+always+breaking%2C+always+improving." alt="Typing SVG" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<h3 title="hehehe"> Hey 👋, I'm Eljumaa!</h3>
+---
 
-<a href="https://www.linkedin.com/in/eljumaa/">
-  <img align="left" alt="jumaa's LinkdeIn" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a href="https://www.instagram.com/hx5.t/">
-  <img align="left" alt="jumaa's Instagram" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
-</a>
-<a href="https://www.x.com/slgu_/">
-  <img align="left" alt="jumaa's Instagram" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
-</a>
-<!--
-<a href="https://www.facebook.com/ZamranxD">
-  <img align="left" alt="Zamran's Instagram" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" />
-</a>
-<br>
-<br>
-<img src="https://komarev.com/ghpvc/?username=ZamranxD&color=blueviolet">
-<br />
-<br />
--->
+## 🚀 About Me
+- 🎓 Cybersecurity student from Jordan.
+- 🔐 Focused on offensive security, hands-on labs, and CTF-style challenges.
+- ✍️ Sharing ideas and writeups through my website and blog.
+- 🤝 Open to collaborating on security research and community projects.
 
-Hi there, I'm **Ahmad Jumaa**, a **Cybersecurity Student** 🚀 from Jordan.
- <!-- Currently, I'm a Community Team Member 🙍🏽‍♂️ [@CallmeMehdi](https://github.com/CallmeMehdi), Kaggler 👨🏽‍💻 [@Kaggle](https://www.kaggle.com/mehdimabrouki), and an Artificial Intelligence intern 👨🏽‍💼.  -->
+## 🌐 Find Me Online
+- Personal site: **[fridayshop.space](https://fridayshop.space/)**
+- Blog: **[blog.fridayshop.space](https://blog.fridayshop.space/data/)**
+- LinkedIn: **[linkedin.com/in/eljumaa](https://www.linkedin.com/in/eljumaa/)**
+- X: **[@slgu_](https://x.com/slgu_/)**
 
-  <img align="right" alt="GIF" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" />
+## 🧰 Core Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,cpp,bash,linux,git,github,vscode&theme=dark" />
+</p>
 
-**About Me!**
-<!--
-- 👨🏽‍💻 I’m currently working as a CSA at Nixxe Solutions.
-- 🌱 I’m currently exploring Python with a big interest in Web Scraping and Data Visualization. 
-- 🤔 My interests are web-automation, video processing and developing some useful and cool stuff xD
-- 💼 I’m pursuing a Bachelor's degree in Computer Science.
-- 💬 Ask me about anything, I love to answer!
-- 📫 Email me at [zamran.butt.1@gmail.com](mailto:zamran.butt.1@gmail.com).
-- 📝 See my [Curriculum Vitae](https://drive.google.com/file/d/1PxlxLA6vGXslYmwybcA_dlr4uQhq-tkm/view?usp=sharing) to get more info.
+## 📊 GitHub Insights
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fr1d4yy&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fr1d4yy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
--->
-**Languages and Tools:**  
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=fr1d4yy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
+## 🎯 2026 Focus
+- Deepen exploit development and web security testing workflows.
+- Publish consistent technical content and challenge writeups.
+- Build practical security tools that solve real problems.
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png"></code>
-<!--
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-<img src="https://github-readme-stats.vercel.app/api?username=ZamranxD&show_icons=true&hide_border=true&count_private=true&theme=shades-of-purple&icon_color=fad000" alt="Zamran's GitHub Stats">
--->
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=fr1d4yy&style=flat-square&color=blueviolet" alt="Profile Views" />
+</p>
