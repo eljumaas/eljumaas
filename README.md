@@ -22,37 +22,34 @@
 
 ---
 
-## 🚀 About Me
-- 🎓 Cybersecurity student from Jordan.
-- 🔐 Focused on offensive security, hands-on labs, and CTF-style challenges.
-- ✍️ Sharing ideas and writeups through my website and blog.
-- 🤝 Open to collaborating on security research and community projects.
+## 💫 About Me
+- cybersec
+- Offensive security learner and CTF player
+- Building projects and sharing writeups on **[fridayshop.space](https://fridayshop.space/)**
 
-## 🌐 Find Me Online
-- Personal site: **[fridayshop.space](https://fridayshop.space/)**
-- Blog: **[blog.fridayshop.space](https://blog.fridayshop.space/data/)**
-- LinkedIn: **[linkedin.com/in/eljumaa](https://www.linkedin.com/in/eljumaa/)**
-- X: **[@slgu_](https://x.com/slgu_/)**
+## 🌐 Socials
+<a href="https://instagram.com/hx5.t"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white"></a>
+<a href="https://linkedin.com/in/eljumaa"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"></a>
+<a href="https://x.com/slgu_"><img src="https://img.shields.io/badge/X-111827?logo=x&logoColor=white"></a>
+<a href="https://fridayshop.space/"><img src="https://img.shields.io/badge/Website-fridayshop.space-0f172a?logo=googlechrome&logoColor=white"></a>
+<a href="https://blog.fridayshop.space/data/"><img src="https://img.shields.io/badge/Blog-latest%20posts-1f2937?logo=hashnode&logoColor=white"></a>
 
-## 🧰 Core Stack
-<p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,cpp,bash,linux,git,github,vscode&theme=dark" />
-</p>
+## 💻 Tech Stack
+<img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">
+<img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white">
+<img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white">
+<img src="https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white">
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white">
+<img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white">
+<img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white">
+<img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 
-## 📊 GitHub Insights
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fr1d4yy&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fr1d4yy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=fr1d4yy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-## 🎯 2026 Focus
-- Deepen exploit development and web security testing workflows.
-- Publish consistent technical content and challenge writeups.
-- Build practical security tools that solve real problems.
+## 📊 GitHub Stats
+<img src="https://github-readme-stats.shion.dev/api?username=fr1d4yy&theme=dark&hide_border=false&include_all_commits=true&count_private=true"><br>
+<img src="https://streak-stats.demolab.com/?user=fr1d4yy&theme=dark&hide_border=false"><br>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=fr1d4yy&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact">
 
 ---
 
